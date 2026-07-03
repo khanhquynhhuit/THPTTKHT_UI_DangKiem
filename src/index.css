@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+  /* Honda Color Palette */
+  --honda-red: #cc0000;
+  --honda-red-hover: #a30000;
+  --honda-black: #111111;
+  --honda-black-light: #222222;
+  --honda-gray: #f3f4f6;
+  --honda-gray-dark: #6b7280;
+  --honda-white: #ffffff;
+  
+  /* Typography */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--honda-white);
+  color: var(--honda-black);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--honda-black);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* =============================
+   AUTH SPLIT SCREEN
+   ============================= */
+.auth-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--honda-white);
+}
+
+.auth-banner {
+  flex: 1;
+  background: linear-gradient(rgba(17, 17, 17, 0.7), rgba(17, 17, 17, 0.7)), url('https://images.unsplash.com/photo-1610486803273-0943ebc3619d?q=80&w=2070&auto=format&fit=crop') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: var(--honda-white);
+  padding: 3rem;
+}
+
+.auth-banner h1 {
+  color: var(--honda-white);
+  font-size: 3.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.auth-banner p {
+  font-size: 1.2rem;
+  text-align: center;
+  max-width: 500px;
+}
+
+.auth-form-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+  background-color: var(--honda-white);
+}
+
+.auth-form-inner {
+  width: 100%;
+  max-width: 450px;
+}
+
+.auth-logo {
+  color: var(--honda-red);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* =============================
+   FORMS & BUTTONS (Boxy, Sharp)
+   ============================= */
+.form-control {
+  border-radius: 0 !important;
+  border: 1px solid #d1d5db;
+  padding: 0.75rem 1rem;
+  font-family: var(--font-body);
+}
+
+.form-control:focus {
+  border-color: var(--honda-black);
+  box-shadow: none;
+}
+
+.btn-honda {
+  background-color: var(--honda-red);
+  color: var(--honda-white);
+  border: none;
+  border-radius: 0;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-honda:hover, .btn-honda:focus {
+  background-color: var(--honda-red-hover);
+  color: var(--honda-white);
+}
+
+.btn-outline-honda {
+  background-color: transparent;
+  color: var(--honda-black);
+  border: 2px solid var(--honda-black);
+  border-radius: 0;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.btn-outline-honda:hover {
+  background-color: var(--honda-black);
+  color: var(--honda-white);
+}
+
+/* =============================
+   LAYOUT NAVBARS
+   ============================= */
+.honda-navbar {
+  background-color: var(--honda-white);
+  border-bottom: 2px solid var(--honda-red);
+  padding: 1rem 2rem;
+}
+
+.honda-navbar-internal {
+  background-color: var(--honda-black);
+  border-bottom: 3px solid var(--honda-red);
+  padding: 1rem 2rem;
+}
+
+.honda-navbar .navbar-brand, .honda-navbar-internal .navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.honda-navbar .navbar-brand { color: var(--honda-red) !important; }
+.honda-navbar-internal .navbar-brand { color: var(--honda-white) !important; }
+
+.honda-nav-link {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  margin-left: 1.5rem;
+  transition: color 0.2s;
+}
+
+.honda-navbar .honda-nav-link { color: var(--honda-black) !important; }
+.honda-navbar .honda-nav-link:hover, .honda-navbar .honda-nav-link.active { color: var(--honda-red) !important; }
+
+.honda-navbar-internal .honda-nav-link { color: #9ca3af !important; }
+.honda-navbar-internal .honda-nav-link:hover, .honda-navbar-internal .honda-nav-link.active { color: var(--honda-white) !important; }
+
+/* =============================
+   CARDS & TABLES
+   ============================= */
+.honda-card {
+  background-color: var(--honda-white);
+  border: 1px solid #e5e7eb;
+  border-radius: 0;
+  border-top: 4px solid var(--honda-red);
+}
+
+.honda-card-dark {
+  background-color: var(--honda-black-light);
+  border: none;
+  border-left: 4px solid var(--honda-red);
+  border-radius: 0;
+  color: var(--honda-white);
+}
+
+.honda-card-title {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--honda-gray-dark);
+}
+
+.honda-card-dark .honda-card-title {
+  color: #9ca3af;
+}
+
+.honda-table {
+  border-radius: 0 !important;
+  border: 1px solid #e5e7eb;
+}
+
+.honda-table th {
+  background-color: var(--honda-gray);
+  color: var(--honda-black);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-bottom: 2px solid var(--honda-black);
+}
+
+.honda-table td {
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+.honda-badge {
+  border-radius: 0;
+  padding: 0.4em 0.8em;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.badge-red { background-color: var(--honda-red); color: white; }
+.badge-black { background-color: var(--honda-black); color: white; }
+.badge-gray { background-color: var(--honda-gray-dark); color: white; }
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .auth-banner { display: none; }
+  .auth-form-wrapper { padding: 2rem; }
+}
